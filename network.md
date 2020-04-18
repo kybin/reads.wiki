@@ -10,4 +10,6 @@ https://evan-moon.github.io/2019/11/26/tcp-congestion-control/
 
 ### http3
 
+https://http3-explained.haxx.se/ko
+
 https://evan-moon.github.io/2019/10/08/what-is-http3/
